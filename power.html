@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!-- saved from url=(0358)https://for-my-strawberry.netlify.app/?mcp_token=eyJwaWQiOjM1OTExNDEsInNpZCI6MTg4MzU4NzU0NSwiYXgiOiIxYjFhOWZkMGE2ZTUzMGYxMTE2MzVkMGY0YmFjZjE4YSIsInRzIjoxNzU4OTYzNTA1LCJleHAiOjE3NjEzODI3MDV9.EnbxwyOv1f2zvPOKUgnvfPVYNT8C7hTyc7gwYxYY1hI&fbclid=PAT01DUANEhpZleHRuA2FlbQIxMAABp9cAIvBfSxDj1KdBvwgtnZK1RzyR1sUkz8RqLj8btwTLF1DXbvAODHjciUIL_aem_OnY_WtMpHEbc4VxA1Q0tCg -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Cutie💖</title>
+    <link rel="stylesheet" href="./power_files/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./power_files/css2" rel="stylesheet">
+
+    <style>
+        #wm-badge {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(255, 192, 203, 0.8);
+            color: #000;
+            padding: 6px 12px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: "Inter", sans-serif;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            z-index: 9999;
+            user-select: none;
+            transition: all 0.3s ease-in-out;
+        }
+        #wm-badge:hover {
+            background: hotpink;
+            color: white;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Intro Overlay -->
+
+    <div id="container"><canvas width="1045" height="783" style="display: block; width: 1045px; height: 783px;"></canvas></div>
+    
+    <!-- Modern Control Panel -->
+    <div id="controls" class="show">
+        <div class="control-group">
+            <button id="playMusic" class="control-btn primary">
+                <span class="btn-icon">🎵</span>
+                <span class="btn-text">Play Music</span>
+            </button>
+            <button id="pulsateToggle" class="control-btn">
+                <span class="btn-icon">💓</span>
+                <span class="btn-text">Stop Pulse</span>
+            </button>
+        </div>
+        <div class="control-group">
+            <button id="resetCamera" class="control-btn">
+                <span class="btn-icon">📷</span>
+                <span class="btn-text">Reset View</span>
+            </button>
+            <button id="viewLetter" class="control-btn letter-btn">
+                <span class="btn-icon">💌</span>
+                <span class="btn-text">View Letter</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Lyrics Display -->
+    <div id="lyrics-container">
+        <div id="lyrics" class="lyrics-text"></div>
+    </div>
+
+    <!-- Letter Modal -->
+    <div id="letterModal" class="letter-modal">
+        <div class="letter-content">
+            <button id="closeLetter" class="close-letter">×</button>
+            <div class="letter-paper">
+                <div class="letter-header">
+                    <h2>💕A Letter for You💕</h2>
+                    <div class="letter-date">With all my love</div>
+                </div>
+                <div class="letter-body">
+                    <p class="greeting">My Dearest,</p>
+                    
+                    <p>Every time I see you, my heart skips a beat just like this pulsing heart on the screen. You are the sweetest person I've ever known, and just like a strawberry, you bring sweetness to every moment of my life.</p>
+                
+                    <p>You are my KuchuPuchu, my darling, my heart, my everything. I hope this brings a smile to your beautiful face and reminds you of how much you mean to me.</p>
+                    
+                    <p class="closing">Forever yours,<br>
+                    <span class="signature">Your Love💖</span></p>
+                </div>
+                <div class="letter-decorations">
+                    <div class="heart-decoration">💕</div>
+                    <div class="heart-decoration">💖</div>
+                    <div class="heart-decoration">💕</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="./power_files/three.min.js.download"></script>
+    <script src="./power_files/OrbitControls.min.js.download"></script>
+    <script src="./power_files/FontLoader.min.js.download"></script>
+    <script src="./power_files/TextGeometry.min.js.download"></script>
+    <script src="./power_files/heart.js.download"></script>
+
+    <script>
+        window.__dummy = true;
+    </script>
+
+    <script>
+        (function(){
+            const wm = atob("bWFkZSBieSBwaW5haw=="); 
+
+            const badge = document.createElement("div");
+            badge.id = "wm-badge";
+            badge.innerText = wm;
+            document.body.appendChild(badge);
+            if(!wm.includes("pinak")){
+                document.body.innerHTML = "<h1 style='color:red;text-align:center'>Site Integrity Compromised</h1>";
+                throw new Error("Watermark missing!");
+            }
+
+            if(!window.__dummy){
+                document.body.innerHTML = "<h1 style='color:red;text-align:center'>Script Tampering Detected</h1>";
+                throw new Error("Dummy script missing!");
+            }
+        })();
+    </script><div id="wm-badge">Made By Yash Jatav</div>
+
+
+
+</body></html>
